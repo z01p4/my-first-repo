@@ -1,1 +1,5 @@
-# my-first-repo
+Nama : Muhammad Rayyan Basalamah
+
+NPM : 2406496372
+
+Kelas : PBP E
